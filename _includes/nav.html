@@ -1,0 +1,36 @@
+<header class="border-b border-line bg-raised dark:border-night-line dark:bg-night-raised">
+  <nav
+    class="mx-auto flex max-w-[960px] flex-wrap items-center justify-between gap-x-8 gap-y-2 px-6 py-3"
+    aria-label="Main"
+  >
+    <div class="flex items-center gap-x-6">
+      <a
+        href="{{ "/" | relative_url }}"
+        class="flex items-center gap-x-2 font-display text-lg font-extrabold text-ink no-underline dark:text-white"
+      >
+        <img
+          class="h-7 w-7"
+          src="{{ "/assets/img/mark.svg" | relative_url }}"
+          alt=""
+          width="28"
+          height="28"
+        >
+        <span>{{ site.title }}</span>
+      </a>
+      <a
+        href="{{ "/about/" | relative_url }}"
+        class="text-sm font-medium {% if page.url == "/about/" %}text-ink underline decoration-2 dark:text-white{% else %}text-ink-muted no-underline hover:underline dark:text-neutral-300{% endif %}"
+        {% if page.url == "/about/" %}aria-current="page"{% endif %}
+      >
+        About
+      </a>
+    </div>
+    <a
+      href="{{ site.repository }}"
+      class="text-sm font-medium text-ink-muted no-underline hover:underline dark:text-neutral-300"
+      data-exit="github"
+    >
+      GitHub
+    </a>
+  </nav>
+</header>

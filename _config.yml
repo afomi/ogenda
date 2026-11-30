@@ -1,0 +1,34 @@
+url: "https://ogenda.app"
+baseurl: ""
+
+title: "Ogenda"
+
+description: "An open pattern for publishing public meeting agendas: one page per meeting, typed items, linked documents, recorded votes, readable by people and machines."
+
+lang: "en-US"
+
+# Picture shown when a page is shared.
+image: "/assets/img/share-card.png"
+image_alt: "Ogenda: easy agendas, effective meetings. ogenda.app"
+
+repository: "https://github.com/afomi/ogenda"
+
+# Where Ogenda's features live now.
+registry_url: "https://registry.jurisdictional.org"
+
+gtm_container_id: "" # Google Tag Manager container (GTM-...); leave empty to turn it off
+ga4_measurement_id: "" # GA4 measurement ID (G-...)
+
+plugins:
+  - jekyll-sitemap
+
+exclude:
+  - package.json
+  - package-lock.json
+  - node_modules
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - DESIGN.md
+  - LICENSE
+  - assets/css/tailwind.css
