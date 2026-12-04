@@ -6,7 +6,9 @@
       name="viewport"
       content="width=device-width, initial-scale=1"
     >
-    {% if page.title and page.title != site.title %}
+    {% if page.seo_title %}
+      {% assign full_title = page.seo_title %}
+    {% elsif page.title and page.title != site.title %}
       {% assign full_title = page.title | append: " - " | append: site.title %}
     {% else %}
       {% assign full_title = site.title %}
@@ -20,6 +22,14 @@
     <link
       rel="canonical"
       href="{{ page.url | absolute_url }}"
+    >
+    <meta
+      property="og:site_name"
+      content="{{ site.title }}"
+    >
+    <meta
+      property="og:locale"
+      content="en_US"
     >
     <meta
       property="og:title"
@@ -42,6 +52,10 @@
       content="{{ site.image | absolute_url }}"
     >
     <meta
+      property="og:image:type"
+      content="image/png"
+    >
+    <meta
       property="og:image:width"
       content="1200"
     >
@@ -57,10 +71,45 @@
       name="twitter:card"
       content="summary_large_image"
     >
+    <meta
+      name="twitter:title"
+      content="{{ full_title }}"
+    >
+    <meta
+      name="twitter:description"
+      content="{{ summary }}"
+    >
+    <meta
+      name="twitter:image"
+      content="{{ site.image | absolute_url }}"
+    >
+    <meta
+      name="twitter:image:alt"
+      content="{{ site.image_alt }}"
+    >
+    <meta
+      name="theme-color"
+      content="#FAFAF8"
+      media="(prefers-color-scheme: light)"
+    >
+    <meta
+      name="theme-color"
+      content="#0F172A"
+      media="(prefers-color-scheme: dark)"
+    >
     <link
       rel="icon"
-      href="{{ "/assets/img/mark.svg" | relative_url }}"
+      href="{{ "/favicon.ico" | relative_url }}"
+      sizes="48x48"
+    >
+    <link
+      rel="icon"
+      href="{{ site.logo | relative_url }}"
       type="image/svg+xml"
+    >
+    <link
+      rel="apple-touch-icon"
+      href="{{ "/assets/img/apple-touch-icon.png" | relative_url }}"
     >
     <link
       rel="preload"
@@ -79,6 +128,37 @@
       defer
     ></script>
     {% include analytics.html %}
+    {% if page.url == "/" %}
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "{{ "/#website" | absolute_url }}",
+            "url": "{{ "/" | absolute_url }}",
+            "name": "{{ site.title }}",
+            "description": {{ site.description | jsonify }},
+            "inLanguage": "{{ site.lang }}",
+            "publisher": { "@id": "{{ "/#organization" | absolute_url }}" }
+          },
+          {
+            "@type": "Organization",
+            "@id": "{{ "/#organization" | absolute_url }}",
+            "name": "{{ site.title }}",
+            "url": "{{ "/" | absolute_url }}",
+            "logo": "{{ "/assets/img/apple-touch-icon.png" | absolute_url }}",
+            "sameAs": ["{{ site.repository }}"],
+            "parentOrganization": {
+              "@type": "Organization",
+              "name": "Civic Studio",
+              "url": "https://civic.studio"
+            }
+          }
+        ]
+      }
+    </script>
+    {% endif %}
     {% if page.json_ld %}
     <script type="application/ld+json">{{ page.json_ld | jsonify }}</script>
     {% endif %}

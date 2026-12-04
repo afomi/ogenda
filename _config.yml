@@ -3,13 +3,16 @@ baseurl: ""
 
 title: "Ogenda"
 
-description: "An open pattern for publishing public meeting agendas: one page per meeting, typed items, linked documents, recorded votes, readable by people and machines."
+description: "Post public meeting agendas as web pages, not just PDFs. Six steps any council, board or commission can follow. Free and open source."
 
 lang: "en-US"
 
 # Picture shown when a page is shared.
 image: "/assets/img/share-card.png"
-image_alt: "Ogenda: easy agendas, effective meetings. ogenda.app"
+image_alt: "Ogenda logo. Publish the agenda, not just the PDF. Six steps to post public meetings people can use. ogenda.app"
+
+# Square mark, used for the favicon and in search results.
+logo: "/assets/img/mark.svg"
 
 repository: "https://github.com/afomi/ogenda"
 

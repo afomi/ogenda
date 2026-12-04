@@ -1,14 +1,15 @@
 ---
 layout: default
 title: Ogenda
-description: "An open pattern for publishing public meeting agendas: one page per meeting, typed items, linked documents, recorded votes, readable by people and machines."
+seo_title: "Ogenda: post public meeting agendas people can use"
+description: "Post public meeting agendas as web pages, not just PDFs. Six steps any council, board or commission can follow. Free and open source."
 ---
 
 <section class="border-b border-line bg-raised dark:border-night-line dark:bg-night-raised">
   <div class="mx-auto grid max-w-[960px] gap-10 px-6 py-14 lg:grid-cols-[1fr_22rem] lg:items-center">
     <div>
       <p class="label text-accent dark:text-accent-bright">
-        An open pattern for public meetings
+        An open way to share public meetings
       </p>
       <h1 class="mt-3 font-display text-4xl/tight font-extrabold tracking-tight text-ink sm:text-5xl/tight dark:text-white">
         Publish the agenda,
@@ -16,9 +17,10 @@ description: "An open pattern for publishing public meeting agendas: one page pe
         not just the PDF.
       </h1>
       <p class="mt-5 max-w-xl text-lg text-ink-muted dark:text-neutral-300">
-        A public meeting agenda is a public record.
-        Published as a page with structure, it tells residents what's coming, connects each item to its history, and lets anyone build on it.
-        Ogenda is the pattern for doing that, and it's free to use.
+        A meeting agenda is a public record.
+        Post it as a web page, item by item, not just as a PDF.
+        Then people can see what's coming up and follow each topic over time.
+        Ogenda shows you how, and it's free.
       </p>
       <div class="mt-8 flex flex-wrap gap-3">
         <a
@@ -26,59 +28,43 @@ description: "An open pattern for publishing public meeting agendas: one page pe
           data-exit="registry"
           class="rounded-md bg-accent px-4 py-2.5 text-sm font-semibold text-white no-underline hover:bg-accent-hover hover:text-white"
         >
-          Publish your body's agendas
+          Post your agendas
         </a>
         <a
           href="#pattern"
           class="rounded-md border border-line-strong px-4 py-2.5 text-sm font-semibold text-ink no-underline hover:border-ink dark:border-night-line dark:text-white"
         >
-          Read the pattern
+          See the six steps
         </a>
       </div>
     </div>
 
     <article
       class="rounded-lg border border-line bg-surface p-5 dark:border-night-line dark:bg-night"
-      itemscope
-      itemtype="https://schema.org/Event"
       aria-label="Example agenda"
     >
       <p class="label text-ink-subtle">
         Example
       </p>
-      <h2
-        class="mt-1 font-display text-lg font-bold text-ink dark:text-white"
-        itemprop="name"
-      >
+      <h2 class="mt-1 font-display text-lg font-bold text-ink dark:text-white">
         Maplewood Parks Commission
       </h2>
       <p class="font-mono text-xs text-ink-subtle">
-        <time
-          itemprop="startDate"
-          datetime="2026-12-08T18:30-08:00"
-        >Tue, Dec 8 · 6:30 PM</time>
+        <time datetime="2026-12-08T18:30-08:00">Tue, Dec 8 · 6:30 PM</time>
         · Regular meeting
       </p>
       <ol class="mt-4 space-y-3">
-        <li
-          itemprop="subEvent"
-          itemscope
-          itemtype="https://schema.org/Event"
-        >
+        <li>
           <p class="text-sm font-semibold text-ink dark:text-white">
             <span class="font-mono text-ink-subtle">1</span>
-            <span itemprop="name">Call to order</span>
+            <span>Call to order</span>
           </p>
           <span class="mt-1 inline-block rounded-full bg-neutral-100 px-2 py-0.5 text-xs text-ink-muted dark:bg-night-raised dark:text-neutral-300">Procedural</span>
         </li>
-        <li
-          itemprop="subEvent"
-          itemscope
-          itemtype="https://schema.org/Event"
-        >
+        <li>
           <p class="text-sm font-semibold text-ink dark:text-white">
             <span class="font-mono text-ink-subtle">2</span>
-            <span itemprop="name">Andrews Park café lease</span>
+            <span>Andrews Park café lease</span>
           </p>
           <span class="mt-1 inline-block rounded-full bg-warning-soft px-2 py-0.5 text-xs text-warning">Public hearing</span>
           <p class="mt-1 text-xs text-ink-muted dark:text-neutral-300">
@@ -87,14 +73,10 @@ description: "An open pattern for publishing public meeting agendas: one page pe
             · 3 earlier meetings
           </p>
         </li>
-        <li
-          itemprop="subEvent"
-          itemscope
-          itemtype="https://schema.org/Event"
-        >
+        <li>
           <p class="text-sm font-semibold text-ink dark:text-white">
             <span class="font-mono text-ink-subtle">3</span>
-            <span itemprop="name">Trail repair contract</span>
+            <span>Trail repair contract</span>
           </p>
           <span class="mt-1 inline-block rounded-full bg-info-soft px-2 py-0.5 text-xs text-info">Action</span>
           <p class="mt-1 font-mono text-xs text-success">
@@ -114,14 +96,15 @@ description: "An open pattern for publishing public meeting agendas: one page pe
   class="mx-auto max-w-[960px] px-6 py-14"
 >
   <p class="label text-accent dark:text-accent-bright">
-    The pattern
+    How it works
   </p>
   <h2 class="mt-2 font-display text-2xl font-bold text-ink dark:text-white">
-    Six things that make an agenda open
+    Six steps to an open agenda
   </h2>
   <p class="mt-3 max-w-2xl text-ink-muted dark:text-neutral-300">
-    Any body can follow these, with any tool.
-    Each one is small, and together they turn a meeting notice into something residents and software can both use.
+    Any council, board or commission can follow these steps, with any software.
+    Each step is small.
+    Together they make a meeting notice easy for people and computers to use.
   </p>
   <ol class="mt-8 grid gap-4 sm:grid-cols-2">
     <li class="rounded-lg border border-line bg-raised p-5 dark:border-night-line dark:bg-night-raised">
@@ -129,50 +112,54 @@ description: "An open pattern for publishing public meeting agendas: one page pe
         1. One page for each meeting
       </h3>
       <p class="mt-1 text-sm text-ink-muted dark:text-neutral-300">
-        A stable link that anyone can share, with no account needed to read it.
-        It goes live when the agenda is published, and it stays.
+        Each meeting gets its own link that anyone can share.
+        No account is needed to read it.
+        The page goes up when the agenda is posted, and it stays up.
       </p>
     </li>
     <li class="rounded-lg border border-line bg-raised p-5 dark:border-night-line dark:bg-night-raised">
       <h3 class="font-display font-semibold text-ink dark:text-white">
-        2. Items with a type
+        2. Every item has a type
       </h3>
       <p class="mt-1 text-sm text-ink-muted dark:text-neutral-300">
-        Consent, public hearing, action, discussion, report.
-        The type tells a resident whether a decision is coming, and when to speak.
+        Consent, public hearing, action, discussion or report.
+        The type tells people if a decision is coming and when they can speak.
       </p>
     </li>
     <li class="rounded-lg border border-line bg-raised p-5 dark:border-night-line dark:bg-night-raised">
       <h3 class="font-display font-semibold text-ink dark:text-white">
-        3. Documents linked to their item
+        3. Documents sit with their item
       </h3>
       <p class="mt-1 text-sm text-ink-muted dark:text-neutral-300">
-        The staff report sits with the item it supports, not at page 140 of a packet.
+        The staff report is right next to the item it explains.
+        No one has to dig for it on page 140 of a packet.
       </p>
     </li>
     <li class="rounded-lg border border-line bg-raised p-5 dark:border-night-line dark:bg-night-raised">
       <h3 class="font-display font-semibold text-ink dark:text-white">
-        4. Readable by machines
+        4. Computers can read it
       </h3>
       <p class="mt-1 text-sm text-ink-muted dark:text-neutral-300">
-        Each page carries schema.org data and a calendar file, so search engines, calendars and civic tools can pick it up without scraping.
+        Each page includes standard data tags (schema.org) and a calendar file.
+        Search engines, calendar apps and civic tools can pick it up on their own.
       </p>
     </li>
     <li class="rounded-lg border border-line bg-raised p-5 dark:border-night-line dark:bg-night-raised">
       <h3 class="font-display font-semibold text-ink dark:text-white">
-        5. Connected to history
+        5. Linked to past meetings
       </h3>
       <p class="mt-1 text-sm text-ink-muted dark:text-neutral-300">
-        People, places and projects link to every earlier item that mentions them.
-        A resident can follow one park across a year of meetings.
+        People, places and projects link to every past item that names them.
+        You can follow one park through a whole year of meetings.
       </p>
     </li>
     <li class="rounded-lg border border-line bg-raised p-5 dark:border-night-line dark:bg-night-raised">
       <h3 class="font-display font-semibold text-ink dark:text-white">
-        6. Votes recorded, member by member
+        6. Every member's vote is recorded
       </h3>
       <p class="mt-1 text-sm text-ink-muted dark:text-neutral-300">
-        The result and each member's position are part of the record from the moment the clerk saves them, with every change logged.
+        The result and how each member voted go on the record as soon as the clerk saves them.
+        Every change is logged.
       </p>
     </li>
   </ol>
@@ -184,11 +171,11 @@ description: "An open pattern for publishing public meeting agendas: one page pe
       Where it lives now
     </p>
     <h2 class="mt-2 font-display text-2xl font-bold text-ink dark:text-white">
-      Ogenda's tools are part of the Public Registry
+      Ogenda's tools are now part of the Public Registry
     </h2>
     <p class="mt-3 max-w-2xl text-ink-muted dark:text-neutral-300">
-      The Public Registry at jurisdictional.org puts the pattern to work for any public body in the United States.
-      Each body is the one Jurisdictional already knows, so its agendas sit beside the government they belong to.
+      The Public Registry at jurisdictional.org puts these six steps to work for any council, board or commission in the United States.
+      Each one is linked to the government it belongs to, so you always know whose meeting you're looking at.
     </p>
     <ul class="mt-6 grid gap-3 text-sm sm:grid-cols-2">
       <li class="rounded-md border border-line p-4 dark:border-night-line">
@@ -198,7 +185,7 @@ description: "An open pattern for publishing public meeting agendas: one page pe
           class="font-semibold"
         >Post meetings and agendas</a>
         <p class="mt-1 text-ink-muted dark:text-neutral-300">
-          Clerks add their body, build typed agendas, record votes and publish.
+          Clerks add their council, board or commission, build the agenda, record votes and publish.
         </p>
       </li>
       <li class="rounded-md border border-line p-4 dark:border-night-line">
@@ -206,14 +193,15 @@ description: "An open pattern for publishing public meeting agendas: one page pe
           href="{{ site.registry_url }}/codes?from=ogenda"
           data-exit="registry"
           class="font-semibold"
-        >Read municipal codes as data</a>
+        >Read city codes as data</a>
         <p class="mt-1 text-ink-muted dark:text-neutral-300">
-          City codes as structured data, compared section by section.
+          City codes split into sections you can search and compare.
         </p>
       </li>
     </ul>
     <p class="mt-6 text-sm text-ink-muted dark:text-neutral-300">
-      Bodies that already publish on Granicus or CivicPlus can bring their meetings in as they are.
+      Already post meetings on Granicus or CivicPlus?
+      You can bring them in as they are.
       <a href="{{ "/about/" | relative_url }}">More about Ogenda</a>.
     </p>
   </div>

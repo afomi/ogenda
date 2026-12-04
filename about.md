@@ -1,36 +1,42 @@
 ---
 layout: page
 title: About
+description: "Ogenda began as an app for posting public meeting agendas. Its tools now live in the Public Registry, and this site keeps the six steps open for anyone."
 kicker: About Ogenda
-lede: "Ogenda started as an agenda app for public bodies. Its tools now live in the Public Registry, and this site keeps the pattern open for anyone."
+lede: "Ogenda began as an app for posting meeting agendas. Its tools now live in the Public Registry. This site keeps the six steps open for anyone to use."
 permalink: /about/
 ---
 
 ## Where Ogenda came from
 
-Ogenda began in 2026 as an open-source agenda platform for boards, commissions and councils, built by [Civic Studio](https://civic.studio){: data-exit="civic-studio"} in Vacaville, California.
+[Civic Studio](https://civic.studio){: data-exit="civic-studio"} in Vacaville, California, built Ogenda in 2026.
+It was a free, open-source app for councils, boards and commissions to post their agendas.
 
-Along the way it learned to read meeting portals, detect the people and places an agenda mentions, record votes member by member, and treat a city's municipal code as data.
+Over time it learned to read meeting websites and spot the people and places an agenda names.
+It recorded how each member voted.
+It also turned a city's code of laws into data you can search.
 
-## Ogenda's features live on in the Public Registry
+## Ogenda's tools now live in the Public Registry
 
-In November 2026 those features moved into the [Public Registry]({{ site.registry_url }}?from=ogenda){: data-exit="registry"}, where each public body is keyed to the government it belongs to on [Jurisdictional](https://jurisdictional.org){: data-exit="jurisdictional"}.
-One place to publish, one place to look.
+In November 2026 those tools moved into the [Public Registry]({{ site.registry_url }}?from=ogenda){: data-exit="registry"}.
+There, each council, board and commission is linked to its government on [Jurisdictional](https://jurisdictional.org){: data-exit="jurisdictional"}.
+One place to post, one place to look.
 
-- Meetings, typed agendas and public meeting pages with calendar files
-- Roll-call votes, action items and an audit log
+- Meetings, agendas and public meeting pages you can add to your calendar
+- Roll-call votes, action items and a log of every change
 - People, places and projects linked across meetings
-- Bills read and commented on provision by provision
-- Municipal codes as data
-- Ingest from Granicus and CivicPlus, with plain-language summaries
+- Bills you can read and comment on, one section at a time
+- City codes as data
+- Meetings brought in from Granicus and CivicPlus, with plain-language summaries
 
-## Use the pattern anywhere
+## Use the six steps anywhere
 
-The [six parts of an open agenda]({{ "/#pattern" | relative_url }}) work with any tool.
-If you publish agendas with your own software, follow them and your meetings will read well for residents and machines alike.
+The [six steps to an open agenda]({{ "/#pattern" | relative_url }}) work with any software.
+If you post agendas with your own tools, follow them, and your meetings will be easy for people and computers to read.
 The code for this site and the original app is on [GitHub]({{ site.repository }}){: data-exit="github"}, under the MIT License.
 
 ## Privacy
 
-This site sets no cookies of its own.
-If site analytics are turned on, they count visits and which link a reader follows out, and nothing more.
+This site doesn't set any cookies of its own.
+If site analytics are on, they count visits and which outside links people click.
+Nothing more.

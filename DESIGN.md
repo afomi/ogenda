@@ -36,6 +36,7 @@
 - **Ink (primary text):** #0D1B2A — navy, authoritative, high contrast
 - **Ink Muted:** #3D4F5F — secondary text, descriptions
 - **Ink Subtle:** #6B7C8B — tertiary text, timestamps, metadata
+- **Logo:** `assets/img/mark.svg` — a page with a folded corner (gradient #4466C2 → #4DA5DA → #62E0E4) over a three-part fan (#3D63D0, #4799C6, #5BBFBC). Pair it with "Ogenda" in Manrope 800, ink #0D1B2A.
 - **Accent:** #0097A7 — teal-700, from logo. Actions, links, focus rings. The one color that pops.
 - **Accent Hover:** #00838F — teal-800
 - **Accent Soft:** #E0F7FA — teal tint for soft backgrounds
@@ -81,3 +82,4 @@
 | 2026-04-07 | Teal accent not blue | Distinct from navy text. Professional but energetic. Logo-derived. |
 | 2026-04-07 | No shadows on cards | Flat + 1px border. Cleaner, more document-like. Shadows are for floating UI. |
 | 2026-11-27 | Static site from jekyll-with-tailwind | Ogenda's features moved into the Public Registry; ogenda.app keeps the design and publishes the pattern. Tokens live in `assets/css/tailwind.css` `@theme`. |
+| 2026-12-04 | Brand mark redrawn as SVG | The page-and-fan mark (blue to teal) from the Elixir app's `logo-square.png`, redrawn as `assets/img/mark.svg` for nav, favicon and share card. Replaces the orange template mark. |
